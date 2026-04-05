@@ -1,0 +1,101 @@
+body {
+    font-family: 'Raleway', sans-serif;
+    margin: 0px;
+    padding: 0px;
+    background: url(img_gym2.jpg);
+    color: white;
+}
+
+.left {
+    display: inline-block;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+}
+
+.left img {
+    width: 70px;
+    filter: invert(100%);
+    padding: 0px 12px;
+}
+
+.left div {
+    text-align: center;
+}
+
+.mid {
+    /* border: 2px solid green; */
+    display: block;
+    width: 42%;
+    margin: 20px auto;
+}
+
+.right {
+    /* border: 2px solid blue; */
+    display: inline-block;
+    position: absolute;
+    top: 20px;
+    right: 0px;
+    margin: 0px 0px;
+    padding: 12px 20px;
+}
+
+.navbar {
+    display: inline-block;
+}
+
+.navbar li {
+    display: inline-block;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    font-size: 18px;
+}
+
+.navbar li a:hover {
+    text-decoration: underline;
+    color: rgb(89, 84, 84);
+}
+
+.search input {
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    border-radius: 23px;
+    padding: 5px 25px;
+    border: 2px solid white;
+    font-family: 'Raleway', sans-serif;
+}
+
+.container {
+    font-family: 'Raleway', sans-serif;
+    border: 2px solid white;
+    margin: 79px 18px;
+    padding: 31px 44px;
+    width: 45%;
+    border-top-right-radius: 250px;
+    border-bottom-right-radius: 250px;
+}
+
+.submit {
+    border: 2px solid grey;
+    padding: 5px;
+    width: 33vw;
+    text-align: center;
+}
+
+.submit:hover {
+    background-color: rgb(39, 39, 39);
+    cursor: pointer;
+}
+
+.form-group input {
+    font-family: 'Raleway', sans-serif;
+    margin: 3px;
+    padding: 6px;
+    width: 250px;
+}
